@@ -13,12 +13,12 @@ For all: check widespread risks
   * Verify expected postcodes returned
   * Save longitudes and latitudes
 * Call Bulk Reverse Geocoding, with both longitudes and latitudes, a limit of 3 and radius of 500m. 
-> Ensure that the 2 expected postcodes are returned
-> Save all 6 returned postcodes and their longitudes and latitudes
+  * Ensure that the 2 expected postcodes are returned
+  * Save all 6 returned postcodes and their longitudes and latitudes
 * Bulk lookup the postcodes
-> Verify postcodes returned are correct
-> Verify longitudes and latitudes returned are correct
+  * Verify postcodes returned are correct
+  * Verify longitudes and latitudes returned are correct
 * Validate all 6 postcodes
-> Ensure they are validated
+  * Ensure they are validated
 * Autocomplete a few of the postcodes
-> Ensure the expected postcodes are returned
+  * Ensure the expected postcodes are returned
