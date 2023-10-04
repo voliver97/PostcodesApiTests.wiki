@@ -1,1 +1,3 @@
-* Having looked at the documentation, the default RestSharp serializer and deserializer treat property names as case-insensitive. So hopefully pascal case property names will be OK.
+# Serialisation
+
+The easiest way to serialise should be to use NewtonSoft.JSON's snake case serialiser. I can't see why this wouldn't work. If it doesn't, we can use JSON property name attributes.
