@@ -1,0 +1,1 @@
+* Having looked at the documentation, the default RestSharp serializer and deserializer treat property names as case-insensitive.
