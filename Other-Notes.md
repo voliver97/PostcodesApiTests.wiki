@@ -1,1 +1,1 @@
-* Having looked at the documentation, the default RestSharp serializer and deserializer treat property names as case-insensitive.
+* Having looked at the documentation, the default RestSharp serializer and deserializer treat property names as case-insensitive. So hopefully pascal case property names will be OK.
